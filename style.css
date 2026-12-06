@@ -53,3 +53,4 @@ footer{border-top:1px solid #352f29;padding:20px 16px;color:#a89c8a;font-size:15
 .brand{display:inline-flex;align-items:center;gap:10px}.brand img{width:44px;height:44px;display:block}
 .foot-logo img{width:40px;height:40px;display:inline-block;vertical-align:middle}
 video.wide{height:auto;aspect-ratio:16/9;background:#000}
+.social{list-style:none;margin:.6em 0;padding:0;display:flex;justify-content:center;flex-wrap:wrap;gap:8px}.social a{display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;padding:0;border-radius:50%;color:#a89c8a;border:1px solid #4a423a}.social a:hover{color:#efe6d6;border-color:#a89c8a}.social svg{display:block}
