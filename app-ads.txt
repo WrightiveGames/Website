@@ -1,4 +1,5 @@
 # app-ads.txt for wrightivegames.com (Llits, Rolling Chilled)
+OWNERDOMAIN=wrightivegames.com
 # Google AdMob
 google.com, pub-7943626877554655, DIRECT, f08c47fec0942fa0
 # Unity Ads (list from Unity Dashboard > Monetization > Organization settings, 2026-12-18)
